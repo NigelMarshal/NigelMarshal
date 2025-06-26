@@ -3,7 +3,7 @@
 </h2>
 
 <h2 align="center">
- I'm Nigel Marshal, a <code>front-end developer</code>
+ I'm Nigel Marshal, a <code>frontend developer</code>
 
   with a passion for crafting delightful user experiences.
 </h1>
