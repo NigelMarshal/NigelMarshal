@@ -9,7 +9,7 @@
 </h1>
 
 
-👨‍💻 Feel free to explore my projects at [nigelmarshal.cv](https://nigelmarshal.cv)
+👨‍💻 Feel free to explore my projects at [nigelmarshal.com](https://nigelmarshal.com)
 
 ⚡ Fun fact: I'm quite the juggler — successfully 50% of the time!
 
